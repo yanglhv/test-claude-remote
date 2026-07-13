@@ -3,6 +3,7 @@ def greet(name: str) -> str:
 
 
 def farewell(name: str) -> str:
+    """向指定用户道别。"""
     return f"bye, {name}"
 
 
